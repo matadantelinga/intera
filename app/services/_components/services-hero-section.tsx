@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export function ServicesHeroSection() {
   return (
-    <Wrap className="grid items-center gap-12 md:grid-cols-2">
+    <Wrap className="grid items-center gap-12 pb-12 md:grid-cols-2 md:pb-16">
       <FadeIn immediate>
         <Eyebrow>Services</Eyebrow>
         <h1 className="text-4xl font-semibold tracking-tight md:text-6xl">

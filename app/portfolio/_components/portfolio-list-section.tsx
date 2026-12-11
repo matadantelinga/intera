@@ -22,7 +22,7 @@ export function PortfolioListSection({
   list: Project[];
 }) {
   return (
-    <Wrap className="pt-10 md:pt-10">
+    <Wrap className="pt-10 pb-12 md:pt-10 md:pb-16">
       <FadeIn immediate delay={0.08}>
         <nav aria-label="Filter" className="flex flex-wrap gap-2">
           {cats.map((x) => (

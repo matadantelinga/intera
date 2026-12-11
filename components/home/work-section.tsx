@@ -7,7 +7,7 @@ import Link from "next/link";
 
 export function WorkSection() {
   return (
-    <Wrap className="pt-0">
+    <Wrap className="pt-0 pb-12 md:pt-0 md:pb-16">
       <FadeIn>
         <Eyebrow>Work</Eyebrow>
         <H>Selected work</H>

@@ -4,7 +4,7 @@ import { Eyebrow, Wrap } from "@/components/section";
 
 export function ProjectHeroSection({ project: p }: { project: Project }) {
   return (
-    <Wrap>
+    <Wrap className="pb-12 md:pb-16">
       <FadeIn immediate>
         <Eyebrow>{p.category}</Eyebrow>
         <h1 className="text-4xl font-semibold tracking-tight md:text-6xl">

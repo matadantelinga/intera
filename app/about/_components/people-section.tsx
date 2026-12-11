@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export function PeopleSection() {
   return (
-    <Wrap className="pt-0">
+    <Wrap className="pt-0 pb-12 md:pt-0 md:pb-16">
       <MotionStagger
         stagger={0.08}
         delay={0}

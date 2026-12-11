@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export function AboutSection() {
   return (
-    <Wrap>
+    <Wrap className="pt-12 pb-12 md:pt-16 md:pb-16">
       <FadeIn>
         <Eyebrow>About</Eyebrow>
         <H>Technology meets creativity.</H>

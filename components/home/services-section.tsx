@@ -6,7 +6,7 @@ import Link from "next/link";
 
 export function ServicesSection() {
   return (
-    <Wrap className="bg-wash max-w-none">
+    <Wrap className="bg-wash max-w-none pt-12 pb-12 md:pt-16 md:pb-16">
       <div className="mx-auto max-w-6xl">
         <FadeIn>
           <Eyebrow>Services</Eyebrow>

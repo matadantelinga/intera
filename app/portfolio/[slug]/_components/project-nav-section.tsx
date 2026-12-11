@@ -10,7 +10,7 @@ export function ProjectNavSection({
   nextSlug: string;
 }) {
   return (
-    <Wrap className="pt-0 text-sm font-medium">
+    <Wrap className="pt-0 pb-12 text-sm font-medium md:pt-0 md:pb-16">
       <FadeIn className="flex justify-between">
         <Link href={`/portfolio/${prevSlug}`}>← Previous Project</Link>
         <Link href={`/portfolio/${nextSlug}`}>Next Project →</Link>

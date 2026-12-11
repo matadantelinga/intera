@@ -4,7 +4,7 @@ import { ContactForm } from "@/components/contact/contact-form";
 
 export function ContactDetailsSection() {
   return (
-    <Wrap className="pt-14 md:pt-14">
+    <Wrap className="pt-14 pb-12 md:pt-14 md:pb-16">
       <div className="grid gap-14 md:grid-cols-2">
         <FadeIn immediate delay={0.08} className="space-y-4">
           <h2 className="text-2xl font-semibold">Let's talk</h2>

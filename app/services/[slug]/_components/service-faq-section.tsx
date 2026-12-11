@@ -4,7 +4,7 @@ import { H, Wrap } from "@/components/section";
 
 export function ServiceFaqSection({ faqs }: { faqs: Service["faqs"] }) {
   return (
-    <Wrap className="pt-0 max-w-3xl">
+    <Wrap className="pt-0 pb-12 md:pt-0 md:pb-16 max-w-3xl">
       <FadeIn>
         <H>FAQ</H>
       </FadeIn>

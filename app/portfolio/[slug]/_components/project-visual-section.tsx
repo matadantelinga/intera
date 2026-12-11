@@ -9,7 +9,7 @@ export function ProjectVisualSection({
   cover?: string;
 }) {
   return (
-    <Wrap className="pt-0">
+    <Wrap className="pt-0 pb-12 md:pt-0 md:pb-16">
       <FadeIn immediate delay={0.08} duration={0.6}>
         {cover ? (
           <Shot

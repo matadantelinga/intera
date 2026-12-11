@@ -41,7 +41,7 @@ const images: Record<string, { src: string; width: number; height: number }> = {
 export function ServiceHeroSection({ service: s }: { service: Service }) {
   const img = images[s.slug];
   return (
-    <Wrap className="grid items-center gap-12 md:grid-cols-2">
+    <Wrap className="grid items-center gap-12 pb-12 md:grid-cols-2 md:pb-16">
       <FadeIn immediate>
         <Eyebrow>{s.title.toUpperCase()}</Eyebrow>
         <h1 className="text-4xl font-semibold tracking-tight md:text-6xl">

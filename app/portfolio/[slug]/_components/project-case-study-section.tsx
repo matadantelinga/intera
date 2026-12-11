@@ -8,7 +8,7 @@ export function ProjectCaseStudySection({
   caseStudy: Project["caseStudy"];
 }) {
   return (
-    <Wrap className="pt-0">
+    <Wrap className="pt-0 pb-12 md:pt-0 md:pb-16">
       <FadeIn>
         <Eyebrow>Case study</Eyebrow>
         <h2 className="max-w-full text-2xl font-semibold tracking-tight md:text-3xl">

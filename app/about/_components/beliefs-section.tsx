@@ -22,7 +22,7 @@ const beliefs = [
 
 export function BeliefsSection() {
   return (
-    <Wrap className="pt-0">
+    <Wrap className="pt-0 pb-12 md:pt-0 md:pb-16">
       <FadeIn>
         <H>What we believe</H>
       </FadeIn>

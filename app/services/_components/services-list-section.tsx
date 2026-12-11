@@ -5,7 +5,7 @@ import { Wrap } from "@/components/section";
 
 export function ServicesListSection() {
   return (
-    <Wrap className="pt-0">
+    <Wrap className="pt-0 pb-12 md:pt-0 md:pb-16">
       <MotionStagger delay={0.06}>
         {services.map((s, i) => (
           <MotionItem key={s.slug} y={12}>
