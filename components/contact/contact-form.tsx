@@ -10,6 +10,7 @@ const svc = [
     "Mobile App Development",
     "IT Consultant",
     "Graphic Design",
+    "CCTV Installation",
     "Other",
   ],
   bud = [

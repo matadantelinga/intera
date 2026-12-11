@@ -34,7 +34,7 @@ export default async function Page({ params }: P) {
       <ServiceCapabilitiesSection capabilities={s.capabilities} />
       <ServiceProcessSection process={s.process} />
       <ServiceBenefitsSection benefits={s.benefits} />
-      <ServiceRelatedWorkSection projects={rel} />
+      {rel.length > 0 && <ServiceRelatedWorkSection projects={rel} />}
       <ServiceFaqSection faqs={s.faqs} />
       <CTA
         title="Ready to move your project forward?"
