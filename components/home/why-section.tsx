@@ -1,3 +1,4 @@
+import { FadeIn } from "@/components/motion";
 import { H, Wrap } from "@/components/section";
 
 const why = [
@@ -13,15 +14,19 @@ const why = [
 export function WhySection() {
   return (
     <Wrap className="pt-0">
-      <H>More than a service provider. A digital partner.</H>
-      <div className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-4">
-        {why.map(([t, d]) => (
-          <div key={t} className="bg-white p-6">
-            <h3 className="font-semibold">{t}</h3>
-            <p className="mt-2 text-sm text-mute">{d}</p>
-          </div>
-        ))}
-      </div>
+      <FadeIn>
+        <H>More than a service provider. A digital partner.</H>
+      </FadeIn>
+      <FadeIn delay={0.08}>
+        <div className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-4">
+          {why.map(([t, d]) => (
+            <div key={t} className="bg-white p-6">
+              <h3 className="font-semibold">{t}</h3>
+              <p className="mt-2 text-sm text-mute">{d}</p>
+            </div>
+          ))}
+        </div>
+      </FadeIn>
     </Wrap>
   );
 }

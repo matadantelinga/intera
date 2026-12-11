@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { FadeIn } from "@/components/motion";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 export const Eyebrow = ({ children }: { children: React.ReactNode }) => (
@@ -29,17 +30,19 @@ export function CTA({
 }) {
   return (
     <section className="px-5 pb-20">
-      <div className="mx-auto max-w-6xl rounded-3xl bg-ink p-10 text-white md:p-16">
-        <h2 className="max-w-2xl text-3xl font-semibold tracking-tight md:text-5xl">
-          {title}
-        </h2>
-        <p className="mt-4 max-w-xl text-white/70">{text}</p>
-        <Button asChild variant="light" className="mt-8">
-          <Link href="/contact">
-            Start a Conversation <ArrowRight size={16} />
-          </Link>
-        </Button>
-      </div>
+      <FadeIn>
+        <div className="mx-auto max-w-6xl rounded-3xl bg-ink p-10 text-white md:p-16">
+          <h2 className="max-w-2xl text-3xl font-semibold tracking-tight md:text-5xl">
+            {title}
+          </h2>
+          <p className="mt-4 max-w-xl text-white/70">{text}</p>
+          <Button asChild variant="light" className="mt-8">
+            <Link href="/contact">
+              Start a Conversation <ArrowRight size={16} />
+            </Link>
+          </Button>
+        </div>
+      </FadeIn>
     </section>
   );
 }

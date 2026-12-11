@@ -1,3 +1,4 @@
+import { FadeIn } from "@/components/motion";
 import { Eyebrow, Wrap } from "@/components/section";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
@@ -6,7 +7,7 @@ import Link from "next/link";
 export function HeroSection() {
   return (
     <Wrap className="grid items-center gap-12 md:grid-cols-2">
-      <div className="rise">
+      <FadeIn immediate>
         <Eyebrow>Design. Technology. Digital experiences.</Eyebrow>
         <h1 className="text-5xl font-semibold leading-[1.05] tracking-tight md:text-7xl">
           Digital experiences built for what's next.
@@ -23,8 +24,13 @@ export function HeroSection() {
             <Link href="/portfolio">Explore Our Work</Link>
           </Button>
         </div>
-      </div>
-      <div className="rise flex items-center justify-center">
+      </FadeIn>
+      <FadeIn
+        immediate
+        delay={0.08}
+        duration={0.6}
+        className="flex items-center justify-center"
+      >
         <Image
           src="/images/interahero.png"
           alt="Intera digital product design and development illustration"
@@ -33,7 +39,7 @@ export function HeroSection() {
           priority
           className="h-auto w-full object-contain"
         />
-      </div>
+      </FadeIn>
     </Wrap>
   );
 }
