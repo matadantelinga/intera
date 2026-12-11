@@ -1,3 +1,4 @@
+import { FadeIn, MotionItem, MotionStagger } from "@/components/motion";
 import { H, Wrap } from "@/components/section";
 
 export function ServiceCapabilitiesSection({
@@ -7,17 +8,23 @@ export function ServiceCapabilitiesSection({
 }) {
   return (
     <Wrap className="pt-0">
-      <H>Capabilities</H>
-      <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        {capabilities.map((c) => (
-          <li
-            key={c}
-            className="rounded-xl border border-line px-4 py-3 text-sm"
-          >
-            {c}
-          </li>
-        ))}
-      </ul>
+      <FadeIn>
+        <H>Capabilities</H>
+      </FadeIn>
+      <MotionStagger delay={0.06}>
+        <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {capabilities.map((c) => (
+            <li key={c} className="flex">
+              <MotionItem
+                y={10}
+                className="w-full rounded-xl border border-line px-4 py-3 text-sm"
+              >
+                {c}
+              </MotionItem>
+            </li>
+          ))}
+        </ul>
+      </MotionStagger>
     </Wrap>
   );
 }

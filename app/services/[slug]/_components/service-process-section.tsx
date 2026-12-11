@@ -1,4 +1,5 @@
 import type { Service } from "@/lib/services";
+import { FadeIn, MotionItem, MotionStagger } from "@/components/motion";
 import { H, Wrap } from "@/components/section";
 
 export function ServiceProcessSection({
@@ -8,16 +9,22 @@ export function ServiceProcessSection({
 }) {
   return (
     <Wrap className="pt-0">
-      <H>Our process</H>
-      <ol className="mt-10 grid gap-8 md:grid-cols-4">
-        {process.map((p, i) => (
-          <li key={p.title}>
-            <p className="text-sm text-brand">0{i + 1}</p>
-            <h3 className="font-semibold">{p.title}</h3>
-            <p className="mt-1 text-sm text-mute">{p.description}</p>
-          </li>
-        ))}
-      </ol>
+      <FadeIn>
+        <H>Our process</H>
+      </FadeIn>
+      <MotionStagger delay={0.06}>
+        <ol className="mt-10 grid gap-8 md:grid-cols-4">
+          {process.map((p, i) => (
+            <li key={p.title}>
+              <MotionItem y={12}>
+                <p className="text-sm text-brand">0{i + 1}</p>
+                <h3 className="font-semibold">{p.title}</h3>
+                <p className="mt-1 text-sm text-mute">{p.description}</p>
+              </MotionItem>
+            </li>
+          ))}
+        </ol>
+      </MotionStagger>
     </Wrap>
   );
 }

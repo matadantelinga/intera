@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { FadeIn } from "@/components/motion";
 import { Wrap } from "@/components/section";
 
 export function ProjectNavSection({
@@ -9,9 +10,11 @@ export function ProjectNavSection({
   nextSlug: string;
 }) {
   return (
-    <Wrap className="flex justify-between pt-0 text-sm font-medium">
-      <Link href={`/portfolio/${prevSlug}`}>← Previous Project</Link>
-      <Link href={`/portfolio/${nextSlug}`}>Next Project →</Link>
+    <Wrap className="pt-0 text-sm font-medium">
+      <FadeIn className="flex justify-between">
+        <Link href={`/portfolio/${prevSlug}`}>← Previous Project</Link>
+        <Link href={`/portfolio/${nextSlug}`}>Next Project →</Link>
+      </FadeIn>
     </Wrap>
   );
 }

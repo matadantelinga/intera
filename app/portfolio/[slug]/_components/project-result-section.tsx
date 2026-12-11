@@ -1,3 +1,4 @@
+import { FadeIn, MotionItem, MotionStagger } from "@/components/motion";
 import { Eyebrow, Visual, Wrap } from "@/components/section";
 
 export function ProjectResultSection({
@@ -9,13 +10,17 @@ export function ProjectResultSection({
 }) {
   return (
     <Wrap className="pt-0">
-      <Eyebrow>The result</Eyebrow>
-      <p className="max-w-2xl text-xl">{result}</p>
-      <div className="mt-10 grid gap-5 md:grid-cols-3">
+      <FadeIn>
+        <Eyebrow>The result</Eyebrow>
+        <p className="max-w-2xl text-xl">{result}</p>
+      </FadeIn>
+      <MotionStagger className="mt-10 grid gap-5 md:grid-cols-3">
         {[1, 2, 3].map((n) => (
-          <Visual key={n} label={`${title} gallery ${n}`} />
+          <MotionItem key={n}>
+            <Visual label={`${title} gallery ${n}`} />
+          </MotionItem>
         ))}
-      </div>
+      </MotionStagger>
     </Wrap>
   );
 }

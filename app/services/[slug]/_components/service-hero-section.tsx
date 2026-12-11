@@ -1,12 +1,13 @@
 import Link from "next/link";
 import type { Service } from "@/lib/services";
+import { FadeIn } from "@/components/motion";
 import { Button } from "@/components/ui/button";
 import { Eyebrow, Visual, Wrap } from "@/components/section";
 
 export function ServiceHeroSection({ service: s }: { service: Service }) {
   return (
     <Wrap className="grid items-center gap-12 md:grid-cols-2">
-      <div>
+      <FadeIn immediate>
         <Eyebrow>{s.title.toUpperCase()}</Eyebrow>
         <h1 className="text-4xl font-semibold tracking-tight md:text-6xl">
           {s.headline}
@@ -20,8 +21,10 @@ export function ServiceHeroSection({ service: s }: { service: Service }) {
             <Link href="/portfolio">View Our Work</Link>
           </Button>
         </div>
-      </div>
-      <Visual label={s.title} />
+      </FadeIn>
+      <FadeIn immediate delay={0.08} duration={0.6}>
+        <Visual label={s.title} />
+      </FadeIn>
     </Wrap>
   );
 }
