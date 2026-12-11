@@ -6,7 +6,7 @@
   --color-wash: #f5f8fd;
   --color-brand: #2563eb;
   --color-tint: #e8f0ff;
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
 }
 body {
   color: var(--color-ink);
