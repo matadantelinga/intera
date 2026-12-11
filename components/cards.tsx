@@ -1,10 +1,14 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import type { Project } from "@/lib/portfolio";
-import { Visual } from "./section";
+import { Shot, Visual } from "./section";
 export const ProjectCard = ({ p }: { p: Project }) => (
   <Link href={`/portfolio/${p.slug}`} className="group block">
-    <Visual label={p.title} />
+    {p.images ? (
+      <Shot src={p.images.cover} alt={`${p.title} website preview`} />
+    ) : (
+      <Visual label={p.title} />
+    )}
     <div className="mt-4 flex items-start justify-between">
       <div>
         <h3 className="text-xl font-semibold">{p.title}</h3>

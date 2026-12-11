@@ -4,9 +4,8 @@ import { projects, getProject } from "@/lib/portfolio";
 import { CTA } from "@/components/section";
 import { ProjectHeroSection } from "./_components/project-hero-section";
 import { ProjectVisualSection } from "./_components/project-visual-section";
-import { ProjectProblemSection } from "./_components/project-problem-section";
-import { ProjectApproachSection } from "./_components/project-approach-section";
-import { ProjectResultSection } from "./_components/project-result-section";
+import { ProjectCaseStudySection } from "./_components/project-case-study-section";
+import { ProjectSolutionsSection } from "./_components/project-solutions-section";
 import { ProjectNavSection } from "./_components/project-nav-section";
 type P = { params: Promise<{ slug: string }> };
 export const generateStaticParams = () =>
@@ -27,10 +26,13 @@ export default async function Page({ params }: P) {
   return (
     <>
       <ProjectHeroSection project={p} />
-      <ProjectVisualSection title={p.title} />
-      <ProjectProblemSection problem={p.problem} />
-      <ProjectApproachSection approach={p.approach} />
-      <ProjectResultSection title={p.title} result={p.result} />
+      <ProjectVisualSection title={p.title} cover={p.images?.cover} />
+      <ProjectCaseStudySection caseStudy={p.caseStudy} />
+      <ProjectSolutionsSection
+        title={p.title}
+        solutions={p.solutions}
+        gallery={p.images?.gallery}
+      />
       <ProjectNavSection prevSlug={prev.slug} nextSlug={next.slug} />
       <CTA title="Have a project like this?" text="Let's talk." />
     </>

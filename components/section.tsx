@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { FadeIn } from "@/components/motion";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
@@ -66,5 +67,29 @@ export const Visual = ({ label }: { label: string }) => (
         <div className="h-20 rounded bg-brand/80" />
       </div>
     </div>
+  </div>
+);
+export const Shot = ({
+  src,
+  alt,
+  className = "aspect-[4/3]",
+  priority,
+}: {
+  src: string;
+  alt: string;
+  className?: string;
+  priority?: boolean;
+}) => (
+  <div
+    className={`relative overflow-hidden rounded-2xl border border-line bg-white ${className}`}
+  >
+    <Image
+      src={src}
+      alt={alt}
+      fill
+      priority={priority}
+      sizes="(min-width: 768px) 50vw, 100vw"
+      className="object-contain"
+    />
   </div>
 );
